@@ -200,7 +200,15 @@ cite { font-style: normal; font-family: var(--mono); font-size: 0.78rem; letter-
 .also { color: var(--muted); }
 @media (max-width: 760px) { .sites li { grid-template-columns: 1fr; gap: 2px; } }
 
-.pkg-link { margin-top: 24px; }
+/* Packages */
+.pkgs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.pkg .price { display: grid; gap: 2px; border-top: 1px dashed var(--line); padding-top: 16px; }
+.pkg .price b { font-family: var(--display); font-weight: 850; font-variation-settings: "wdth" 108; font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.05; color: var(--blaze); font-variant-numeric: tabular-nums; }
+.pkg .price span { color: var(--muted); font-size: var(--step--1); }
+.pkg ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.pkg li { display: flex; gap: 12px; align-items: baseline; }
+.pkg li::before { content: ""; width: 8px; height: 2px; background: var(--blaze); flex: none; transform: translateY(-4px); }
+@media (max-width: 760px) { .pkgs { grid-template-columns: 1fr; } }
 
 /* About */
 .about-body p { font-size: var(--step-1); line-height: 1.5; max-width: 52ch; }
@@ -274,8 +282,7 @@ footer a { color: var(--ink); text-underline-offset: 3px; }
         <p class="lede">I handle the tech for local businesses. Websites, showing up on Google, the forms and emails that bring customers in, and the odd jobs in between.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#contact">Text Danny</a>
-          <a class="btn btn-ghost" href="#work">My work</a>
-          <a class="btn btn-ghost" href="/trades/">Packages and prices</a>
+          <a class="btn btn-ghost" href="#prices">Packages and prices</a>
         </div>
         <p class="referral">Most of my clients started as neighbors.</p>
       </div>
@@ -335,7 +342,7 @@ footer a { color: var(--ink); text-underline-offset: 3px; }
         </div>
         <blockquote class="review fedi-review">
           <p>“Daniel not only has the technical skill but strong marketing instincts. Smart. Thoughtful. Responsive. Solutions-oriented.”</p>
-          <cite>Phil Gomes, Fedi · ★★★★★ on Google</cite>
+          <cite>Phil Gomes, Fedi</cite>
         </blockquote>
       </article>
     </div>
@@ -343,7 +350,7 @@ footer a { color: var(--ink); text-underline-offset: 3px; }
     <div class="small-jobs">
       <span class="label">And smaller jobs</span>
       <ul>
-        <li>For Omayra Bites, a Puerto Rican food truck in Stroudsburg: a site in English and Spanish, and the look of her brand. “He uses my ideas and makes magic.” ★★★★★ on Google.</li>
+        <li>For a Puerto Rican food truck in Stroudsburg: a site in English and Spanish, and the look of her brand.</li>
         <li>For a neighbor: turned 144 handwritten pages into a typeset, 26,000-word novel, edited to match the original.</li>
         <li>Advised multiple clients on blockchain security and the risks of onboarding into crypto.</li>
       </ul>
@@ -366,7 +373,47 @@ footer a { color: var(--ink); text-underline-offset: 3px; }
       <div class="service"><dt>Keeping it running</dt><dd>Domains, email, hosting and fixes. Text me when it breaks.</dd></div>
       <div class="service"><dt>Everything else</dt><dd>The odd tech jobs. I use AI to get more done for less.</dd></div>
     </dl>
-    <p class="pkg-link"><a class="visit" href="/trades/">See the two packages and what they cost →</a></p>
+  </section>
+
+  <section id="prices">
+    <div class="section-head">
+      <span class="label"><span class="blaze" aria-hidden="true"></span>Two packages</span>
+      <h2>What it costs</h2>
+      <p>Take one or both. You'll know the price before I start.</p>
+    </div>
+
+    <div class="pkgs">
+      <article class="job pkg">
+        <div>
+          <div class="meta">One time</div>
+          <h3>A site you own</h3>
+          <div class="kind">For a business with no website, or one that isn't working</div>
+        </div>
+        <ul>
+          <li>Personalized, built from your reviews and job photos</li>
+          <li>Your domain, in your name. I host and run the site</li>
+          <li>Linked on your Google profile</li>
+          <li>A quote form that reaches your phone</li>
+        </ul>
+        <div class="price"><b>$999</b><span>one time. Price may vary by the size of the site.</span></div>
+      </article>
+
+      <article class="job pkg">
+        <div>
+          <div class="meta">Monthly · No contract</div>
+          <h3>Getting found</h3>
+          <div class="kind">The weekly work behind the house-cleaning result above</div>
+        </div>
+        <ul>
+          <li>Your Google profile, kept up every week</li>
+          <li>A page for each service and town you cover</li>
+          <li>Review requests to happy customers</li>
+          <li>Lead tracking and a one-page report each month</li>
+          <li>Wave Back: a text back to every caller you miss</li>
+        </ul>
+        <div class="price"><b>$499</b><span>a month, cancel any time</span></div>
+      </article>
+    </div>
   </section>
 
   <section class="own-section">
@@ -385,7 +432,7 @@ footer a { color: var(--ink); text-underline-offset: 3px; }
       <h2>A little about Danny</h2>
     </div>
     <div class="about-body">
-      <p>I've been building on the internet since 2017. I speak English, Russian and Hebrew, and enough Spanish to build Omayra's site in both languages. I work by the rule I grew up with: if you do something, do it right.</p>
+      <p>I've been building on the internet since 2017. I speak English, Russian and Hebrew, and enough Spanish to build a food truck's site in both languages. I work by the rule I grew up with: if you do something, do it right.</p>
     </div>
   </section>
 
